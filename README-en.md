@@ -77,7 +77,7 @@ With only one domain, you can create multiple different email addresses, similar
 
 - **Frontend Framework**: [Vue3](https://vuejs.org/)
 
-- **UI Framework**: [Element Plus](https://element-plus.org/)
+
 
 - **Email Service**: [Resend](https://resend.com/)
 
